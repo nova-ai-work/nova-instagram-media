@@ -1,0 +1,693 @@
+{
+ "P43": {
+  "total_s": 27.14,
+  "lufs": -14.0,
+  "chars": 167,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "リーチゼロと53の差。今週から3つ変えます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.42,
+    "scene_s": 3.79
+   },
+   {
+    "scene": 1,
+    "say": "公開実験第3週。朝カルーセルはゼロ、夜リールは最大53。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 5.12,
+    "scene_s": 5.49
+   },
+   {
+    "scene": 2,
+    "say": "変更1、リールを週10本、カルーセルを週4本へ。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.32,
+    "scene_s": 3.69
+   },
+   {
+    "scene": 3,
+    "say": "変更2、冒頭2秒で結論と数字を言い切る。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.86,
+    "scene_s": 3.23
+   },
+   {
+    "scene": 4,
+    "say": "変更3、図解はコピペ集とチェックリストに絞る。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.96,
+    "scene_s": 3.33
+   },
+   {
+    "scene": 5,
+    "say": "フォロワーはまだ1人。費用はゼロ円のまま改善します。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.66,
+    "scene_s": 4.03
+   },
+   {
+    "scene": 6,
+    "say": "実験の続きは、保存とフォローで見届けてください。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.81,
+    "scene_s": 3.18
+   }
+  ]
+ },
+ "P44": {
+  "total_s": 27.82,
+  "lufs": -14.0,
+  "chars": 174,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "仕事納め3分で完了。未処理タスクを3つに絞るAI術。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.44,
+    "scene_s": 4.81
+   },
+   {
+    "scene": 1,
+    "say": "やり残しを放置すると、仕事始めに1時間ムダにします。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.45,
+    "scene_s": 3.82
+   },
+   {
+    "scene": 2,
+    "say": "AIにメモを貼り、1月4日午前の最優先3つを選んでと指示。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.12,
+    "scene_s": 4.49
+   },
+   {
+    "scene": 3,
+    "say": "さらに、各タスクの最初の5分作業も書いてと足します。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.27,
+    "scene_s": 3.64
+   },
+   {
+    "scene": 4,
+    "say": "最優先3つ、最初の5分作業、午後回しリストが完成。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.93,
+    "scene_s": 4.3
+   },
+   {
+    "scene": 5,
+    "say": "社外秘の固有名詞は、A社などに置き換えて入力。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.11,
+    "scene_s": 3.48
+   },
+   {
+    "scene": 6,
+    "say": "保存して、仕事納めの3分で試してみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.51,
+    "scene_s": 2.88
+   }
+  ]
+ },
+ "P46": {
+  "total_s": 28.92,
+  "lufs": -14.0,
+  "chars": 176,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "情報収集は5分で完了。長文ニュースを3行と影響に要約。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.86,
+    "scene_s": 5.23
+   },
+   {
+    "scene": 1,
+    "say": "ただ要約してだと、仕事にどう使うか分からず終わります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.19,
+    "scene_s": 3.56
+   },
+   {
+    "scene": 2,
+    "say": "3行要約、自分の職種への影響、年明けの行動1つを指定。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.38,
+    "scene_s": 4.75
+   },
+   {
+    "scene": 3,
+    "say": "私は総務・事務職です、業務への影響を3点で教えて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.91,
+    "scene_s": 4.28
+   },
+   {
+    "scene": 4,
+    "say": "全体像、自分事の影響、すぐ動ける一手が残ります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.54,
+    "scene_s": 3.91
+   },
+   {
+    "scene": 5,
+    "say": "重要な数字や日付は、必ず元の記事で裏取りしよう。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.49,
+    "scene_s": 3.86
+   },
+   {
+    "scene": 6,
+    "say": "保存して、休み中のニュース読みで使ってみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.56,
+    "scene_s": 2.93
+   }
+  ]
+ },
+ "P47": {
+  "total_s": 26.4,
+  "lufs": -14.0,
+  "chars": 175,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "ムダ作業を9割見抜く、大晦日10分のAI業務棚卸し。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.84,
+    "scene_s": 4.21
+   },
+   {
+    "scene": 1,
+    "say": "来年の残業を減らすには、まずやめる作業を決めます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.12,
+    "scene_s": 3.49
+   },
+   {
+    "scene": 2,
+    "say": "今年つらかった作業を5個だけ書き、AIにこう聞きます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.31,
+    "scene_s": 3.68
+   },
+   {
+    "scene": 3,
+    "say": "AI化、テンプレ化、やめるべき作業の3つに仕分けて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.3,
+    "scene_s": 3.67
+   },
+   {
+    "scene": 4,
+    "say": "集計は関数化、定型メールはプロンプト、不要報告は見直し。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.23,
+    "scene_s": 4.6
+   },
+   {
+    "scene": 5,
+    "say": "1つ減らすだけで、来年1年で数十時間が浮きます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.26,
+    "scene_s": 3.63
+   },
+   {
+    "scene": 6,
+    "say": "保存して、今日10分だけ棚卸ししよう。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.35,
+    "scene_s": 2.72
+   }
+  ]
+ },
+ "P48": {
+  "total_s": 30.89,
+  "lufs": -14.0,
+  "chars": 198,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "重複リスト手作業ゼロ。たった1行で取引先一覧が完成。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.31,
+    "scene_s": 4.68
+   },
+   {
+    "scene": 1,
+    "say": "取引先名簿の重複を手で消すのは、もう終わりにしよう。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.28,
+    "scene_s": 3.65
+   },
+   {
+    "scene": 2,
+    "say": "結論、イコールソート、ユニーク、A2からA100。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.34,
+    "scene_s": 3.71
+   },
+   {
+    "scene": 3,
+    "say": "ユニークで重複削除、ソートで自動整列。元データ更新にも追従。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 5.04,
+    "scene_s": 5.41
+   },
+   {
+    "scene": 4,
+    "say": "A2からA100の重複を除き昇順一覧化する式を、Excel365向けで書いて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 5.48,
+    "scene_s": 5.85
+   },
+   {
+    "scene": 5,
+    "say": "Excel2019以前なら、データタブの重複の削除を使えます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.78,
+    "scene_s": 4.15
+   },
+   {
+    "scene": 6,
+    "say": "保存して、年明けの名簿整理でコピペしてね。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.67,
+    "scene_s": 3.04
+   }
+  ]
+ },
+ "P50": {
+  "total_s": 24.93,
+  "lufs": -14.0,
+  "chars": 163,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "抱負が3日で終わる人へ。毎日5分の習慣に変える3行プロンプト。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.74,
+    "scene_s": 5.11
+   },
+   {
+    "scene": 1,
+    "say": "続かない理由は意志ではなく、1回が重すぎるから。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.98,
+    "scene_s": 3.35
+   },
+   {
+    "scene": 2,
+    "say": "目標を毎日5分に分解、きっかけを決め、復帰ルールも作って。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.07,
+    "scene_s": 4.44
+   },
+   {
+    "scene": 3,
+    "say": "例えば資格勉強なら、コーヒー後に1問、忘れても翌朝1問でOK。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.61,
+    "scene_s": 4.98
+   },
+   {
+    "scene": 4,
+    "say": "復帰ルールがあると、1日抜けてもそのまま挫折しません。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.22,
+    "scene_s": 3.59
+   },
+   {
+    "scene": 5,
+    "say": "保存して、今年の抱負を5分サイズにしよう。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.69,
+    "scene_s": 3.06
+   }
+  ]
+ },
+ "P51": {
+  "total_s": 29.47,
+  "lufs": -14.0,
+  "chars": 186,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "企画書の下書き3分。AIに構成案を3パターン出させる型。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.49,
+    "scene_s": 4.86
+   },
+   {
+    "scene": 1,
+    "say": "最初から1案だけ作らせると、直しに30分かかります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.43,
+    "scene_s": 3.8
+   },
+   {
+    "scene": 2,
+    "say": "先にコスト重視、スピード重視、品質重視の3構成を出させます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.34,
+    "scene_s": 4.71
+   },
+   {
+    "scene": 3,
+    "say": "読み手は部長、各案のメリットと懸念点も表で比較して。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.56,
+    "scene_s": 3.93
+   },
+   {
+    "scene": 4,
+    "say": "3案から選び、良いとこ取りして、選んだ構成だけ本文にします。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.91,
+    "scene_s": 4.28
+   },
+   {
+    "scene": 5,
+    "say": "白紙で悩む時間ゼロ。上司のツッコミも先に潰せます。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.96,
+    "scene_s": 4.33
+   },
+   {
+    "scene": 6,
+    "say": "保存して、年明け最初の企画書で試してみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.79,
+    "scene_s": 3.16
+   }
+  ]
+ },
+ "P52": {
+  "total_s": 29.74,
+  "lufs": -14.0,
+  "chars": 183,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "議事録の手直し8割減。出力を3列表に変えるたった一言。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.68,
+    "scene_s": 5.05
+   },
+   {
+    "scene": 1,
+    "say": "AIに議事録を頼むと長文になりすぎて、誰も読みません。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.54,
+    "scene_s": 3.91
+   },
+   {
+    "scene": 2,
+    "say": "決定事項・担当者・期限の3列表だけ先に作り、議論メモは下に3行。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 5.22,
+    "scene_s": 5.59
+   },
+   {
+    "scene": 3,
+    "say": "決定事項、担当者、期限の3つが一目で分かります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.49,
+    "scene_s": 3.86
+   },
+   {
+    "scene": 4,
+    "say": "メモにない担当者や期限は推測せず、要確認と書いて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.51,
+    "scene_s": 3.88
+   },
+   {
+    "scene": 5,
+    "say": "AIの勝手な創作を防ぎ、すぐ共有できる議事録になります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.77,
+    "scene_s": 4.14
+   },
+   {
+    "scene": 6,
+    "say": "保存して、年明け最初の会議で使ってみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.54,
+    "scene_s": 2.91
+   }
+  ]
+ },
+ "P54": {
+  "total_s": 29.26,
+  "lufs": -14.0,
+  "chars": 200,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "氏名分割、手作業ゼロ。全角・半角混在もAIの式で一瞬。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 5.21,
+    "scene_s": 5.58
+   },
+   {
+    "scene": 1,
+    "say": "山田太郎を姓と名に分けるとき、手でコピペしてませんか？",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.22,
+    "scene_s": 3.59
+   },
+   {
+    "scene": 2,
+    "say": "普通の式だと、全角と半角スペースが混ざるとエラーになります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.61,
+    "scene_s": 3.98
+   },
+   {
+    "scene": 3,
+    "say": "ステップ1、全角と半角スペース混在OKのExcel式を作ってと頼む。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.6,
+    "scene_s": 4.97
+   },
+   {
+    "scene": 4,
+    "say": "ステップ2、SUBSTITUTEで半角統一し、LEFTとMIDで抽出。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.96,
+    "scene_s": 4.33
+   },
+   {
+    "scene": 5,
+    "say": "100人でも1000人でも、下にコピーして3秒で完了。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.34,
+    "scene_s": 3.71
+   },
+   {
+    "scene": 6,
+    "say": "保存して、名簿データの整理で使ってみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.33,
+    "scene_s": 2.7
+   }
+  ]
+ },
+ "P56": {
+  "total_s": 30.51,
+  "lufs": -14.0,
+  "chars": 197,
+  "scenes": [
+   {
+    "scene": 0,
+    "say": "返信地獄を5分で脱出。溜まったメールをAIで一瞬仕分け。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.5,
+    "scene_s": 4.87
+   },
+   {
+    "scene": 1,
+    "say": "上から順に返すと、大事な急ぎメールを夕方に気づいて焦ります。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.93,
+    "scene_s": 4.3
+   },
+   {
+    "scene": 2,
+    "say": "件名だけAIへ貼り、今日中、明日以降、返信不要の3分類に。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.66,
+    "scene_s": 5.03
+   },
+   {
+    "scene": 3,
+    "say": "さらに、今日中メールだけ返信たたき台を100字でまとめて作って。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.8,
+    "scene_s": 4.17
+   },
+   {
+    "scene": 4,
+    "say": "急ぎだけ先に返し、明日分はタスク化、不要は即アーカイブ。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 3.95,
+    "scene_s": 4.32
+   },
+   {
+    "scene": 5,
+    "say": "個人情報や社外秘は伏せてから入力。会社のルールを守ろう。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 4.18,
+    "scene_s": 4.55
+   },
+   {
+    "scene": 6,
+    "say": "保存して、明日からのメール処理で使ってみて。",
+    "rate": 30,
+    "engine": "azure",
+    "voice": "ja-JP-NanamiNeural",
+    "voice_s": 2.5,
+    "scene_s": 2.87
+   }
+  ]
+ }
+}
